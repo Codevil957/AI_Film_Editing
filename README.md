@@ -17,12 +17,19 @@ An AI-powered video editing tool that automatically removes silent parts from vi
 
 ## 📂 Folder Structure
 AI_VideoEditor/
+
 ├── backend/
+
 │ ├── main.py
+
 │ ├── services/
+
 │ │ └── auto_cut_silence.py
+
 │ └── requirements.txt
+
 └── samples/
+
 🧰 Setup Instructions
 
 1. Clone the repo  
