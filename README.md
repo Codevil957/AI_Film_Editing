@@ -1,5 +1,4 @@
 # AI_Film_Editing
-# 🎬 AI Video Editor
 
 An AI-powered video editing tool that automatically removes silent parts from videos using **speech detection** and **machine learning**.
 
